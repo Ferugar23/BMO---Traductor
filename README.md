@@ -22,7 +22,7 @@ El diseño de hardware prioriza la eficiencia de componentes y la estabilidad el
 | **Recepción UART (RX)** | GPIO 16 | TX (Pin Físico 8 - RPi) |
 | **Referencia Común** | GND | GND (Pin Físico 6 - RPi) |
 
-![Hardware del Prototipo BMO](assets/BMO - Traductor.png)
+![Hardware del Prototipo BMO](assets/BMO%20-%20Traductor.png)
 
 ## 📡 Procesamiento Digital de Señales (DSP)
 
@@ -39,5 +39,3 @@ El sistema cuenta con un ruteo dinámico dependiendo de los requerimientos de la
 *   **Hardware:** Raspberry Pi 4, NodeMCU ESP32, Micrófono USB, Sistema de altavoces ALSA.
 *   **Software/Librerías:** Python 3, `pygame` (UI gráfica), `numpy` / `scipy` (Matemáticas DSP), `pyserial` (Comunicaciones), `sounddevice`.
 
----
-**Autor:** E. Ugarte
